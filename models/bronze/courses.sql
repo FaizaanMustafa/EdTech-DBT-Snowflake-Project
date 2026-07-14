@@ -1,0 +1,1 @@
+select * from {{source('snowflake_source','course_data')}}
