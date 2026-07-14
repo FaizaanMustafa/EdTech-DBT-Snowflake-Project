@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: snowflake_source
+    database: ed_tech
+    schema: raw
+    tables:
+      - name: course_data
+      - name: enrolments_data
+      - name: students_data
